@@ -8,7 +8,7 @@ ucr_read takes in raw UCR data, cleans them, and aggregates into state. In the p
 **Maintainer**: Igor Holas (github.com/iholas)
 
 **Required parameters:**  
-* **ucr_data** is the raw file from FBI
+* **ucr_filepath** is the full path and file name for the raw data from FBI
 * **out_data** is the output SAS data 
 
 **Variables returned**
