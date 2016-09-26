@@ -11,5 +11,5 @@ ucr_read takes in raw UCR data, cleans them, and aggregates into state. In the p
 * **ucr_filepath** is the full path and file name for the raw data from FBI
 * **out_data** is the output SAS data 
 
-**Variables returned**
-In total about 370 variables are returned, plus a state identifier. See [this wiki page](https://github.com/iholas/ucr_read/wiki/Variables-returned) for details. 
+**Variables returned**  
+In total **370 variables are returned**, plus a state identifier. See [this wiki page](https://github.com/iholas/ucr_read/wiki/Variables-returned) for details. 
