@@ -14,4 +14,10 @@ ucr_read takes in raw UCR data, cleans them, and aggregates into state. In the p
 * **out_data** is the output SAS data 
 
 **Variables returned**  
-In total **370 variables are returned**, plus a state identifier. See [this page](https://github.com/iholas/ucr_read/wiki/Variables-returned) for more details on the variables returned, and the variable naming convention . 
+In total **370 variables are returned**, plus a state identifier. See [this page](https://github.com/iholas/ucr_read/wiki/Variables-returned) for more details on the variables returned, and the variable naming convention. 
+
+**Relevant Reference**
+This macro was developed as part of my work on this book: 
+*Corporal Punishment in U.S. Public Schools:Legal Precedents, Current Practices, and Future Policy*<br/>
+Gershoff, Elizabeth, Purtell, Kelly M., Holas, Igor<br/>
+[Publisher link](http://www.springer.com/us/book/9783319148175)
