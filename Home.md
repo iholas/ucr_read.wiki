@@ -7,6 +7,8 @@ ucr_read is a SAS macro for processing the [FBI Uniform Crime Reporting](https:/
 
 ucr_read takes in raw UCR data, cleans them, and aggregates into state. In the process, the macro also aggregates from the individual offense categories to top level "offense groups." See [the dedicated section](https://github.com/iholas/ucr_read/wiki/FBI-Offense-Classification) for more. 
 
+A version of this macro was successfully used to process UCR data ranging from 1961 to 2011. 
+
 **Maintainer**: Igor Holas (github.com/iholas)
 
 ##Required parameters:  
