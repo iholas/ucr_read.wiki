@@ -1,7 +1,9 @@
 #Welcome to the ucr_read wiki
+![ucr seal](https://ucr.fbi.gov/image/ucr-seal)
+
 
 **General Info**: 
-ucr_read is a SAS macro for processing the FBI UCR data. This macro was used in preparing data for a project at The University if Texas at Austin, Department of Human development and Family sciences.  
+ucr_read is a SAS macro for processing the [FBI Uniform Crime Reporting](https://ucr.fbi.gov/) data. This macro was used in preparing data for a project at The University if Texas at Austin, Department of Human development and Family sciences.  
 
 ucr_read takes in raw UCR data, cleans them, and aggregates into state. In the process, the macro also aggregates from the individual offense categories to top level "offense groups." See [the dedicated section](https://github.com/iholas/ucr_read/wiki/FBI-Offense-Classification) for more. 
 
