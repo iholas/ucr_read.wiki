@@ -1,4 +1,4 @@
-Welcome to the ucr_read wiki!
+#Welcome to the ucr_read wiki
 
 **General Info**: 
 ucr_read is a SAS macro for processing the FBI UCR data. This macro was used in preparing data for a project at The University if Texas at Austin, Department of Human development and Family sciences.  
